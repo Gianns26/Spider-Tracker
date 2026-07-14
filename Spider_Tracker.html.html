@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spider-Man Responsive Website</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+body{
+font-family:Arial, sans-serif;
+background:#0b1f5c;
+color:white;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+}
+header{
+background:#c8102e;
+text-align:center;
+padding:25px;
+border-bottom:5px solid #1e90ff;
+}
+header h1{
+font-size:2.5rem;
+}
+header p{
+margin-top:10px;
+}
+/* NAVIGATION */
+nav{
+background:#1e90ff;
+}
+nav ul{
+list-style:none;
+display:flex;
+justify-content:center;
+}
+nav ul li{
+padding:15px 25px;
+}
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+nav ul li:hover{
+background:#c8102e;
+}
+/* MAIN CONTENT */
+main{
+flex: 1;
+padding:20px;
+}
+.container{
+display:flex;
+gap:20px;
+}
+.card{
+flex:1;
+background:white;
+color:#333;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.3);
+text-align:center;
+}
+.card img{
+width:100%;
+height:700px;
+object-fit:cover;
+border-radius:8px;
+margin-bottom:15px;
+display:block;
+}
+.card h2{
+color:#c8102e;
+margin-bottom:10px;
+}
+button{
+margin-top:15px;
+padding:10px 20px;
+border:none;
+background:#c8102e;
+color:white;
+border-radius:5px;
+cursor:pointer;
+font-weight:bold;
+}
+button:hover{
+background:#1e90ff;
+}
+footer{
+background:#111;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+@media screen and (max-width: 768px){
+header h1{
+font-size:2rem;
+}
+.container{
+flex-wrap:wrap;
+}
+.card{
+flex:1 1 45%;
+}
+nav ul{
+flex-wrap:wrap;
+}
+nav ul li{
+flex:1 1 50%;
+text-align:center;
+}
+}
+@media screen and (max-width: 480px){
+header h1{
+font-size:1.6rem;
+}
+nav ul{
+flex-direction:column;
+}
+nav ul li{
+width:100%;
+text-align:center;
+border-top:1px solid rgba(255,255,255,0.3);
+}
+.container{
+flex-direction:column;
+}
+.card{
+width:100%;
+}
+main{
+padding:10px;
+flex: 1;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<h1> Spider Tracker </h1>
+<p>Find who's responsible for power</p>
+</header>
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Characters</a></li>
+<li><a href="#">Movies</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</nav>
+<main>
+<div class="container">
+<div class="card">
+<img src = "https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:auto/h:auto/q:75/https://bleedingcool.com/wp-content/uploads/2026/03/91L-sHLfYL._SL1500_.jpg">
+<h2>Spider-Man</h2>
+<p>
+Your friendly neighborhood hero who protects New York
+using his spider powers and quick wit.
+</p>
+<button onclick="showHero()">Learn More</button>
+</div>
+<div class="card">
+<img src =
+"https://the616comics.com/cdn/shop/products/image_a3d24f3d-e080-45e9-bb6b-5f415094114a_1024x1024.jpg?v=1669129131">
+<h2>Miles Morales</h2>
+<p>
+A new generation Spider-Man with camouflage and
+bio-electric venom powers.
+</p>
+<button onclick="showMiles()">Learn More</button>
+</div>
+<div class="card">
+<img src = "https://m.media-amazon.com/images/I/91BAAkP7YCL.jpg">
+<h2>Spider-Verse</h2>
+<p>
+Different Spider-People from across the multiverse
+working together to save reality.
+</p>
+<button onclick="showVerse()">Learn More</button>
+</div>
+</div>
+</main>
+<footer>
+<p>© 2026 Spider Tracker</p>
+</footer>
+<script>
+function showHero(){
+alert("Peter Parker is the original Spider-Man!");
+}
+function showMiles(){
+alert("Miles Morales has Venom Blast and Camouflage abilities!");
+}
+function showVerse(){
+alert("Anyone can wear the mask. That's the message of Spider-Verse!");
+}
+</script>
+</body>
+</html>
